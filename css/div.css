@@ -1,0 +1,40 @@
+.header {
+    background-color: rgb(0, 179, 255);
+    color: rgb(75, 69, 55);
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .content {
+    margin: 15px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 5px;
+  }
+  
+  .footer {
+    background-color: rgb(0, 179, 255);
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+  }
+  div:hover {
+    background-color: rgb(174, 232, 112);
+    cursor: pointer;
+    transform: scale (1,05);
+    transition: all 0.3s ease;
+  }
+  .column{
+    width: 50%;
+    text-align: center;
+  }
+  .footer{
+    display: flex;
+    width: 100;
+    justify-content: space-around;
+    padding: 20px 0;
+    bottom: 0;
+  }
